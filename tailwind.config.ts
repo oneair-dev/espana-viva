@@ -11,6 +11,18 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        espana: {
+          red: '#c0392b',
+          gold: '#f39c12',
+          navy: '#1a2340',
+          cream: '#fdf8f0',
+        },
+      },
+      fontFamily: {
+        serif: ['Georgia', 'Times New Roman', 'serif'],
+      },
+      transitionDuration: {
+        '400': '400ms',
       },
     },
   },
